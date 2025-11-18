@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38">
+  <g id="Icon_-_Social" data-name="Icon - Social" transform="translate(-348 -5328)">
+    <circle id="Ellipse_7" data-name="Ellipse 7" cx="19" cy="19" r="19" transform="translate(348 5328)" fill="#f2f2f2"/>
+    <g id="Icon_feather-instagram" data-name="Icon feather-instagram" transform="translate(354 5333.999)">
+      <path id="Subtraction_2" data-name="Subtraction 2" d="M15,20H5a5.006,5.006,0,0,1-5-5V5A5.006,5.006,0,0,1,5,0H15a5.005,5.005,0,0,1,5,5V15A5.005,5.005,0,0,1,15,20ZM10.042,4.956a4.995,4.995,0,1,0,.734.054A4.991,4.991,0,0,0,10.042,4.956Zm5.624-1.624a1,1,0,1,0,1,1A1,1,0,0,0,15.666,3.333Zm-5.622,9.624a3,3,0,1,1,1.348-.321A2.984,2.984,0,0,1,10.044,12.956Z" transform="translate(3 3.001)" fill="#cc1422"/>
+    </g>
+  </g>
+</svg>
